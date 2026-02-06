@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>checkout</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <script src="bootstrap.bundle.min.js"></script>
+    <link href="plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+    <div style="height: 100px;">
+        <div class="navbar navbar-expand-sm">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-8">
+
+                        <ul class="navbar-nav ">
+                            <li class="nav-item ">
+                                <a class="nav-link" href="project2.html" style="font-size: 40px;"> Wish</a>
+                            </li>
+                            <li class="nav-item p-4">
+                                <a class="nav-link" href="categories2.html"> HOME</a>
+                            </li>
+                            <li class="nav-item p-4">
+                                <a class="nav-link" href="categories2.html">CLOTHES</a>
+                            </li>
+                            <li class="nav-item p-4">
+                                <a class="nav-link" href="categories2.html">ACCESORIES</a>
+                            </li>
+                            <li class="nav-item p-4">
+                                <a class="nav-link" href="categories2.html">LINGERIES</a>
+                            </li>
+                            <li class="nav-item p-4">
+                                <a class="nav-link" href="contact.html">CONTACT</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4" style="display: flex; padding-left: 300px; position: relative; top: 35px;">
+                        <div>
+                            <img src="image2/avatar.svg" alt="" style="width: 26px; margin: 2px;">
+                        </div>
+                        <div>
+                            <img src="image2/shopping-bag.svg" alt="" style="width: 26px; margin: 2px;">
+                        </div>
+                        <div>
+                            <img src="image2/star.svg" alt="" style="width: 26px; margin: 2px;">
+                        </div>
+                        <div style="position: relative; padding-left: 26px;" data-bs-target="#about"
+                            data-bs-toggle="offcanvas">
+                            <i class="fa fa-bars fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="offcanvas offcanvas-end" id="about">
+
+            <div class="offcanvas-header">
+                <h2 class="offcanvas-title"> Wish</h2>
+                <div class="btn-close" data-bs-dismiss="offcanvas"></div>
+            </div>
+
+            <div class="offcanvs-body">
+                <form action="">
+                    <input type="text" placeholder="search" style="position: relative; padding-left: 20px;">
+                </form>
+                <ul style="list-style-type: none;">
+                    <li>
+                        <a style="text-decoration: none; color: black; justify-self: end;" href="">HOME</a>
+                    </li>
+                    <li>
+                        <a style="text-decoration: none; color: black;" href="">CLOTHES</a>
+                    </li>
+                    <li>
+                        <a style="text-decoration: none; color: black;" href="">ACCESSORIES</a>
+                    </li>
+                    <li>
+                        <a style="text-decoration: none; color: black;" href="">LINGERIES</a>
+                    <li>
+                        <a style="text-decoration: none; color: black;" href="">CONTACTS</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div style="height: 2                                                                                                                                                                                                                       00px; width: 100%;"></div>
+    <div class="row">
+        <div class="col-md-6">
+            <div style="position: relative; padding-left: 70px;">
+                <div>
+                    <h1>
+                        BILLING DETAILS
+                    </h1>
+                </div><br><br>
+                <form action="">
+                    <input type="text" placeholder="First Name"
+                        style="width: 49%; padding: 10px; height: 60px; font-weight: bold;">
+                    <input type="text" name="" placeholder="Last Name" id=""
+                        style="width: 49%; padding: 10px; height: 60px; font-weight: bold;"><br><br>
+                    <input type="text" placeholder="Company"
+                        style="width: 100%; height: 60px; font-weight: bold;"><br><br>
+                    <input type="email" placeholder="E-mail"
+                        style="width: 100%; height: 60px; font-weight: bold;"><br><br>
+                    <select name="" id="" style="width: 100%; height: 60px; font-weight: bold;">
+                        <option value="">country</option>
+                        <option value="">Nigeria</option>
+                        <option value="">Canada</option>
+                        <option value="">Brazil</option>
+                    </select><br><br>
+                    <input type="text" placeholder="Address"
+                        style="width: 100%; height: 60px; font-weight: bold;"><br><br>
+                    <input type="text" placeholder="Town" style="width: 100%; height: 60px; font-weight: bold;"><br><br>
+                    <input type="number" placeholder=" Zip Code"
+                        style="width: 49%; padding: 10px; height: 60px; font-weight: bold;">
+                    <input type="number" placeholder="Phone No"
+                        style="width: 49%; padding: 10px; height: 60px; font-weight: bold;"><br><br>
+                    <textarea name="" id="" cols="60" rows="10" placeholder="Leave a comment about your order"
+                        style="font-weight: bold;"></textarea><br><br>
+                    <div style="display: flex;">
+                        <input type="checkbox" style="width: 7%;">
+                        <h5>Create an account</h5>
+                    </div><br>
+                    <div style="display: flex;">
+                        <input type="checkbox" style="width: 7%;">
+                        <h5>Ship to a differnt address</h5>
+                    </div><br>
+
+                </form>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div style="background-color: rgb(247, 246, 246);">
+                <div style="padding-left: 50px; top: 20px; position: relative;">
+                    <h1>CART TOTAL</h1>
+                </div><br><br>
+                <div style="padding-left: 50px; padding-right: 50px;">
+                    <div style="border: 1px solid black; display: flex; padding: 10px; ">
+                        <h5 style="padding-left: 5px;">Product</h5>
+                        <h5 style="padding-left: 350px;">Total</h5>
+                    </div>
+                    <div style="border: 1px solid black; display: flex; padding: 10px;">
+                        <h5>2 piece swimsuit</h5>
+                        <h5 style="padding-left: 265px;">$35.00</h5>
+                    </div>
+                    <div style="border: 1px solid black; display: flex; padding: 10px;">
+                        <h5>Subtotal</h5>
+                        <h5 style="padding-left: 335px;">$35.00</h5>
+                    </div>
+                    <div style="border: 1px solid black; display: flex; padding: 10px;">
+                        <h5>Shipping</h5>
+                        <h5 style="padding-left: 335px;">$5.00</h5>
+                    </div>
+                    <div style="border: 1px solid black; display: flex; padding: 50px;">
+                        <h5>TOTAL</h5>
+                        <h5 style="padding-left: 320px;">$40.00</h5>
+                    </div>
+                </div><br><br>
+                <form action="">
+                    <div style="display: flex; padding-left: 50px;">
+                        <input type="radio" style="width: 15%; bottom: 5px; position: relative;">
+                        <h6>CASH ON DELIVERY</h6>
+                    </div><br>
+                    <div style="display: flex; padding-left: 50px;">
+                        <input type="radio" style="width: 15%; bottom: 5px; position: relative;">
+                        <h6>PAYPAL</h6>
+                        <img src="image2/master.jpg" alt="">
+                        <img src="image2/visa.jpg" alt="">
+                    </div>
+                </form><br><br>
+                <div>
+                    <center>
+                        <button class="btn btn-secondary" style=" width: 80%; padding-right: 50px; height: 60px;">Send Orders</button>
+                    </center>
+                </div><br><br>
+            </div>
+        </div>
+    </div><br><br>
+    <div class="row">
+        <div class="container d-flex">
+            <div class="col-md-3 px-2">
+                <div class="border" style="display: flex; padding: 30px;">
+                    <div>
+                        <img src="image2/option_1.png" alt="">
+                    </div>
+                    <div style="position: relative; padding-left: 20px;">
+                        <h5>30 Days Return</h5>
+                        <h6 style="color: gray;">No question asked</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 px-2">
+                <div class="border" style="display: flex; padding: 30px;">
+                    <div>
+                        <img src="image2/option_2.png" alt="">
+                    </div>
+                    <div style="position: relative; padding-left: 20px;">
+                        <h5>Free Delivery</h5>
+                        <h6 style="color: gray;">on all orders</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 px-2">
+                <div class="border" style="display: flex; padding: 30px;">
+                    <div>
+                        <img src="image2/option_3.png" alt="">
+                    </div>
+                    <div style="position: relative; padding-left: 20px;">
+                        <h5>Secure Payments</h5>
+                        <h6 style="color: gray;">No need to worry</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 px-2">
+                <div class="border" style="display: flex; padding: 30px;">
+                    <div>
+                        <img src="image2/option_4.png" alt="">
+                    </div>
+                    <div style="position: relative; padding-left: 20px;">
+                        <h5>24/7 Support</h5>
+                        <h6 style="color: gray;">Just call us</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div><br><br>
+    <div>
+        <footer>
+            <div>
+                <center>
+                    <h1 style="font-size: 50px;">
+                        Wish
+                    </h1>
+                </center>
+            </div>
+            <div style="display: flex;">
+                <ul style="display: flex; list-style: none; position: relative; padding-left: 380px;">
+                    <li class="nav-item p-4">
+                        <a class="nav-link" href=""> HOME</a>
+                    </li>
+                    <li class="nav-item p-4">
+                        <a class="nav-link" href="">CLOTHES</a>
+                    </li>
+                    <li class="nav-item p-4">
+                        <a class="nav-link" href="">ACCESORIES</a>
+                    </li>
+                    <li class="nav-item p-4">
+                        <a class="nav-link" href="">LINGERIES</a>
+                    </li>
+                    <li class="nav-item p-4">
+                        <a class="nav-link" href="">CONTACT</a>
+                    </li>
+                </ul>
+            </div><br>
+            <div>
+                <ul style="list-style-type: none; display: flex; position: relative; padding-left: 550px;">
+                    <li><a href="#" style="margin: 10px;"><i class="fa fa-pinterest"></i></a></li>
+                    <li><a href="#" style="margin: 10px;"><i class="fa fa-linkedin"></i></a></li>
+                    <li><a href="#" style="margin: 10px;"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                    <li><a href="#" style="margin: 10px;"><i class="fa fa-reddit-alien" aria-hidden="true"></i></a></li>
+                    <li><a href="#" style="margin: 10px;"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                </ul>
+            </div><br>
+            <div>
+                <h6>
+                    <center>
+                        Copyright ©2024 All rights reserved | This template is made with love by Jeeniscode
+                    </center>
+                </h6>
+            </div>
+        </footer>
+    </div>
+
+</body>
+
+</html>

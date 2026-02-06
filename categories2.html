@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <script src="bootstrap.bundle.min.js"></script>
+    <link href="plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+</head>
+<style>
+    .name:hover {
+        background-color: rgb(65, 46, 46);
+    }
+
+    .producta {
+        background-image: url(image2/sidebar_promo_1.jpg);
+        height: 600px;
+        width: 50%;
+        justify-content: center;
+        align-items: center;
+        background-repeat: no-repeat;
+        display: flex;
+        margin: 20px;
+        background-position: center;
+        background-size: cover;
+
+    }
+
+    .product_1 {
+        background-color: rgb(44, 31, 31);
+        height: 300px;
+        width: 50%;
+        border: 3px solid rgb(110, 100, 86);
+        color: white;
+    }
+
+    .productb {
+        background-image: url(image2/sidebar_promo_2.jpg);
+        height: 600px;
+        width: 50%;
+        justify-content: center;
+        align-items: center;
+        background-repeat: no-repeat;
+        display: flex;
+        margin: 20px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .product_2 {
+        background-color: rgb(44, 31, 31);
+        height: 300px;
+        width: 50%;
+        border: 3px solid rgb(110, 100, 86);
+        color: white;
+    }
+</style>
+
+<body>
+    <div style="height: 100px;">
+        <div class="navbar navbar-expand-sm">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-8">
+
+                        <ul class="navbar-nav ">
+                            <li class="nav-item ">
+                                <a class="nav-link" href="project2.html" style="font-size: 40px;"> Wish</a>
+                            </li>
+                            <li class="nav-item p-4">
+                                <a class="nav-link" href="categories2.html"> HOME</a>
+                            </li>
+                            <li class="nav-item p-4">
+                                <a class="nav-link" href="categories2.html">CLOTHES</a>
+                            </li>
+                            <li class="nav-item p-4">
+                                <a class="nav-link" href="categories2.html">ACCESORIES</a>
+                            </li>
+                            <li class="nav-item p-4">
+                                <a class="nav-link" href="categories2.html">LINGERIES</a>
+                            </li>
+                            <li class="nav-item p-4">
+                                <a class="nav-link" href="contact.html">CONTACT</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4" style="display: flex; padding-left: 300px; position: relative; top: 35px;">
+                        <div>
+                            <img src="image2/avatar.svg" alt="" style="width: 26px; margin: 2px;">
+                        </div>
+                        <div>
+                            <img src="image2/shopping-bag.svg" alt="" style="width: 26px; margin: 2px;">
+                        </div>
+                        <div>
+                            <img src="image2/star.svg" alt="" style="width: 26px; margin: 2px;">
+                        </div>
+                        <div style="position: relative; padding-left: 26px;" data-bs-target="#about"
+                            data-bs-toggle="offcanvas">
+                            <i class="fa fa-bars fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="offcanvas offcanvas-end" id="about">
+
+            <div class="offcanvas-header">
+                <h2 class="offcanvas-title"> Wish</h2>
+                <div class="btn-close" data-bs-dismiss="offcanvas"></div>
+            </div>
+
+            <div class="offcanvs-body">
+                <form action="">
+                    <input type="text" placeholder="search" style="position: relative; padding-left: 20px;">
+                </form>
+                <ul style="list-style-type: none;">
+                    <li>
+                        <a style="text-decoration: none; color: black; justify-self: end;" href="project2.html">HOME</a>
+                    </li>
+                    <li>
+                        <a style="text-decoration: none; color: black;" href="categories2.html">CLOTHES</a>
+                    </li>
+                    <li>
+                        <a style="text-decoration: none; color: black;" href="categories2.html">ACCESSORIES</a>
+                    </li>
+                    <li>
+                        <a style="text-decoration: none; color: black;" href="categories2.html">LINGERIES</a>
+                    <li>
+                        <a style="text-decoration: none; color: black;" href="contact.html">CONTACTS</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="width: 100%; height: 200px;"></div>
+
+        <div class="row">
+            <div class="container mt-5" style="display: flex;">
+                <div class="col-md-6 px-3">
+                    <div class="list-group list-group">
+                        <a href="" class="list-group-item list-group-item-action "
+                            style="height: 50px; background-color: rgb(219, 217, 217);"> Categories</a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">Wedding Dresses
+                            (23)</a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">Swimsuit
+                            (11)</a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">Jeans (61)</a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">Tops (34)</a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">Shorts (33)</a>
+                    </div>
+                </div>
+                <div class="col-md-6 px-3">
+                    <div class="list-group list-group">
+                        <a href="" class="list-group-item list-group-item-action "
+                            style="height: 50px; background-color: rgb(219, 217, 217);"> Colors</a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">
+                            <div style="display: flex;">
+                                <div style="margin: 10px; height: 15px; width: 3%; background-color: black;">
+                                </div>
+                                <div style="padding-left: 20px; padding-top: 8px;">
+                                    <h6>Black (34)</h6>
+                                </div>
+                            </div>
+                        </a>
+
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">
+                            <div style="display: flex;">
+                                <div style="margin: 10px; height: 15px; width: 3%; background-color: red;">
+                                </div>
+                                <div style="padding-left: 20px; padding-top: 8px;">
+                                    <h6>Red (64)</h6>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">
+                            <div style="display: flex;">
+                                <div style="margin: 10px; height: 15px; width: 3%; background-color: blue;">
+                                </div>
+                                <div style="padding-left: 20px; padding-top: 8px;">
+                                    <h6>Blue (67)</h6>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">
+                            <div style="display: flex;">
+                                <div style="margin: 10px; height: 15px; width: 3%; background-color: pink;">
+                                </div>
+                                <div style="padding-left: 20px; padding-top: 8px;">
+                                    <h6>Pink (50)</h6>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">
+                            <div style="display: flex;">
+                                <div style="margin: 10px; height: 15px; width: 3%; background-color: green;">
+                                </div>
+                                <div style="padding-left: 20px; padding-top: 8px;">
+                                    <h6>Green (47)</h6>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div><br><br>
+        <div class="row">
+            <div class="container mt-5" style="display: flex;">
+                <div class="col-md-6 px-3">
+                    <div class="list-group list-group">
+                        <a href="" class="list-group-item list-group-item-action "
+                            style="height: 50px; background-color: rgb(219, 217, 217);">Sizes</a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">Extra-large XL
+                            (23)</a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">Medium M
+                            (11)</a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">Small S (61)</a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 50px;">Large L (34)</a>
+                    </div>
+                </div>
+                <div class="col-md-6 px-3">
+                    <div class="list-group list-group">
+                        <a href="" class="list-group-item list-group-item-action "
+                            style="height: 50px; background-color: rgb(219, 217, 217);">Prices</a>
+                        <div>
+                            <input type="range">
+                        </div>
+                        <a href="" class="list-group-item list-group-item-action btn btn-secondary">Clear Price</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="container mt-5" style="display: flex;">
+                <div class="col-md-6 px-3">
+                    <div class="list-group list-group" style="border: 1px rgb(204, 201, 201) solid;">
+                        <a href="" class="list-group-item list-group-item-action "
+                            style="height: 50px; background-color: rgb(219, 217, 217);">Best Sellers
+                        </a>
+
+                        <div style="display: flex;">
+                            <div style="margin: 10px;">
+                                <img src="image2/best_1.jpg" alt="">
+                            </div>
+                            <div style="padding-left: 20px; padding-top: 10px;">
+                                <h5>Blue Dress With Dots</h5>
+                                <h5 style="color: gray;">$45</h5>
+                            </div>
+                            <div>
+                                <button class="btn"
+                                    style=" top: 20px; left: 250px; position: relative;  background-color: rgb(158, 145, 145); color: white;">+</button>
+                            </div>
+                        </div><br>
+
+
+                        <div style="display: flex;">
+                            <div style="margin: 10px;">
+                                <img src="image2/best_2.jpg" alt="">
+                            </div>
+                            <div style="padding-left: 20px; padding-top: 10px;">
+                                <h5>White T-shirt</h5>
+                                <h5 style="color: gray;">$45</h5>
+                            </div>
+                            <div>
+                                <button class="btn"
+                                    style=" top: 20px; left: 320px; position: relative;  background-color: rgb(158, 145, 145); color: white;">+</button>
+                            </div>
+                        </div><br>
+
+
+                        <div style="display: flex;">
+                            <div style="margin: 10px;">
+                                <img src="image2/best_3.jpg" alt="">
+                            </div>
+                            <div style="padding-left: 20px; padding-top: 10px;">
+                                <h5>Blue Dress With Dots</h5>
+                                <h5 style="color: gray;">$45</h5>
+                            </div>
+                            <div>
+                                <button class="btn"
+                                    style=" top: 20px; left: 250px; position: relative;  background-color: rgb(158, 145, 145); color: white;">+</button>
+                            </div>
+                        </div><br>
+
+
+                        <div style="display: flex;">
+                            <div style="margin: 10px;">
+                                <img src="image2/best_4.jpg" alt="">
+                            </div>
+                            <div style="padding-left: 20px; padding-top: 10px;">
+                                <h5>White T-shirt</h5>
+                                <h5 style="color: gray;">$45</h5>
+                            </div>
+                            <div>
+                                <button class="btn"
+                                    style=" top: 20px; left: 320px; position: relative;  background-color: rgb(158, 145, 145); color: white;">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 px-3">
+                    <div class="list-group list-group">
+                        <a href="" class="list-group-item list-group-item-action" style="height: 120px; ">
+                            <div style="display: flex; margin: 20px; height: 50px;">
+                                <div>
+                                    <img src="image2/option_1.png" alt="">
+                                </div>
+                                <div>
+                                    <h4 style="padding-left: 30px;">30 Days Return</h4>
+                                    <h6 style="padding-left: 30px; color: gray;"> No question asked</h6>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 120px; ">
+                            <div style="display: flex; margin: 20px; height: 50px;">
+                                <div>
+                                    <img src="image2/option_2.png" alt="">
+                                </div>
+                                <div>
+                                    <h4 style="padding-left: 30px;">Free Delivery</h4>
+                                    <h6 style="padding-left: 30px; color: gray;">On all orders</h6>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 120px; ">
+                            <div style="display: flex; margin: 20px; height: 50px;">
+                                <div>
+                                    <img src="image2/option_3.png" alt="">
+                                </div>
+                                <div>
+                                    <h4 style="padding-left: 30px;">Secure Payments</h4>
+                                    <h6 style="padding-left: 30px; color: gray;">No need to worrry</h6>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="" class="list-group-item list-group-item-action" style="height: 120px; ">
+                            <div style="display: flex; padding: 20px; height: 50px;">
+                                <div>
+                                    <img src="image2/option_4.png" alt="">
+                                </div>
+                                <div>
+                                    <h4 style="padding-left: 30px;">24/7 Support</h4>
+                                    <h6 style="padding-left: 30px; color: gray;"> Just call us</h6>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div><br><br>
+        <div class="row">
+            <div class="container">
+                <div style="display: flex;">
+                    <div class="col-md-6">
+                        <div>
+                            <div style=" padding-left: 20px;">
+                                <h6>Woman's Fashion</h6><br><br>
+                                <div style="display: flex;">
+                                    <div style="background-color: rgb(104, 97, 97); height: 40px; width: 8%;"></div>
+                                    <div style="background-color: black; height: 40px; width: 8%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div>
+                            <div style="left: 100px; position: relative; display: flex; margin-top: 60px;">
+                                <div class="dropdown">
+                                    <button class="dropdown-toggle btn" data-bs-toggle="dropdown" style="border: 1px solid
+                                 rgb(201, 197, 197); width: 150%; height: 50px;  margin: 10px;"> Show All</button>
+                                    <ul class="dropdown-menu">
+                                        <li class="dropdown-item">Show all</li>
+                                        <li class="dropdown-item">Price</li>
+                                        <li class="dropdown-item">Stars</li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown">
+                                    <button class="dropdown-toggle btn" data-bs-toggle="dropdown"
+                                        style="border: 1px solid 
+                                rgb(201, 197, 197); width: 200%; height: 50px; margin: 10px; left: 70px; position: relative;"> Show</button>
+                                    <ul class="dropdown-menu">
+                                        <li class="dropdown-item">3</li>
+                                        <li class="dropdown-item">6</li>
+                                        <li class="dropdown-item">12</li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><br><br><br>
+        <div class="row">
+            <div class="col-md-4">
+                <div>
+                    <img src="image2/product_1.jpg" alt="" class="w-100 px-2">
+                </div><br>
+                <div style="display: flex;">
+                    <div>
+                        <div class="rating rating_4" style="display: flex; padding-left: 20px; color: yellow;">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <div style="padding-left: 20px;">
+                            <h1><a href="" style="text-decoration: none; font-size: 20px; color: black;">Woman's Long
+                                    Dress</a>
+                            </h1>
+                            <h3>$45 .00</h3>
+                        </div>
+                    </div>
+
+                    <div>
+                        <button class="btn" style=" top: 55px; left: 150px; position: relative;
+                          background-color: rgb(158, 145, 145); color: white;">+</button>
+                    </div>
+
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div>
+                    <img src="image2/product_2.jpg" alt="" class="w-100 px-2">
+                </div><br>
+                <div style="display: flex;">
+                    <div>
+                        <div class="rating rating_4" style="display: flex; padding-left: 10px; color: yellow;">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <div style="padding-left: 10px;">
+                            <h1><a href="" style="text-decoration: none; font-size: 20px; color: black;">Two Piece
+                                    Swimsuit</a>
+                            </h1>
+                            <h3>$35 .00</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <button class="btn" style=" top: 55px; left: 180px; position: relative;
+                          background-color: rgb(158, 145, 145); color: white;">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div>
+                    <img src="image2/product_3.jpg" alt="" class="w-100 px-2">
+                </div><br>
+                <div style="display: flex;">
+                    <div>
+                        <div class="rating rating_4" style="display: flex; padding-left: 10px; color: yellow;">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <div style="padding-left: 10px;">
+                            <h1><a href="" style="text-decoration: none; font-size: 20px; color: black;">Men's Blue
+                                    Jackets</a>
+                                <h3>$145.00</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <button class="btn" style=" top: 55px; left: 180px; position: relative;
+                          background-color: rgb(158, 145, 145); color: white;">+</button>
+                    </div>
+                </div>
+            </div>
+
+        </div><br><br>
+        <div class="row">
+            <div class="col-md-4">
+                <div>
+                    <img src="image2/product_10.jpg" alt="" class="w-100 px-2">
+                </div><br>
+                <div style="display: flex;">
+                    <div>
+                        <div class="rating rating_4" style="display: flex; padding-left: 20px; color: yellow;">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <div style="padding-left: 20px;">
+                            <h1><a href="" style="text-decoration: none; font-size: 20px; color: black;">Woman's Long
+                                    Dress</a>
+                            </h1>
+                            <h3>$45 .00</h3>
+                        </div>
+                    </div>
+
+                    <div>
+                        <button class="btn" style=" top: 55px; left: 150px; position: relative;
+                          background-color: rgb(158, 145, 145); color: white;">+</button>
+                    </div>
+
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div>
+                    <img src="image2/product_5.jpg" alt="" class="w-100 px-2">
+                </div><br>
+                <div style="display: flex;">
+                    <div>
+                        <div class="rating rating_4" style="display: flex; padding-left: 10px; color: yellow;">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <div style="padding-left: 10px;">
+                            <h1><a href="" style="text-decoration: none; font-size: 20px; color: black;">Two Piece
+                                    Swimsuit</a>
+                            </h1>
+                            <h3>$35 .00</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <button class="btn" style=" top: 55px; left: 180px; position: relative;
+                          background-color: rgb(158, 145, 145); color: white;">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div>
+                    <img src="image2/product_6.jpg" alt="" class="w-100 px-2">
+                </div><br>
+                <div style="display: flex;">
+                    <div>
+                        <div class="rating rating_4" style="display: flex; padding-left: 10px; color: yellow;">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <div style="padding-left: 10px;">
+                            <h1><a href="" style="text-decoration: none; font-size: 20px; color: black;">Men's Blue
+                                    Jackets</a>
+                                <h3>$145.00</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <button class="btn" style=" top: 55px; left: 180px; position: relative;
+                          background-color: rgb(158, 145, 145); color: white;">+</button>
+                    </div>
+                </div>
+            </div>
+
+        </div><br><br>
+        <div class="row">
+            <div class="col-md-4">
+                <div>
+                    <img src="image2/product_7.jpg" alt="" class="w-100 px-2">
+                </div><br>
+                <div style="display: flex;">
+                    <div>
+                        <div class="rating rating_4" style="display: flex; padding-left: 20px; color: yellow;">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <div style="padding-left: 20px;">
+                            <h1><a href="" style="text-decoration: none; font-size: 20px; color: black;">Woman's Long
+                                    Dress</a>
+                            </h1>
+                            <h3>$45 .00</h3>
+                        </div>
+                    </div>
+
+                    <div>
+                        <button class="btn" style=" top: 55px; left: 150px; position: relative;
+                          background-color: rgb(158, 145, 145); color: white;">+</button>
+                    </div>
+
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div>
+                    <img src="image2/product_8.jpg" alt="" class="w-100 px-2">
+                </div><br>
+                <div style="display: flex;">
+                    <div>
+                        <div class="rating rating_4" style="display: flex; padding-left: 10px; color: yellow;">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <div style="padding-left: 10px;">
+                            <h1><a href="" style="text-decoration: none; font-size: 20px; color: black;">Two Piece
+                                    Swimsuit</a>
+                            </h1>
+                            <h3>$35 .00</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <button class="btn" style=" top: 55px; left: 180px; position: relative;
+                          background-color: rgb(158, 145, 145); color: white;">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div>
+                    <img src="image2/product_9.jpg" alt="" class="w-100 px-2">
+                </div><br>
+                <div style="display: flex;">
+                    <div>
+                        <div class="rating rating_4" style="display: flex; padding-left: 10px; color: yellow;">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <div style="padding-left: 10px;">
+                            <h1><a href="" style="text-decoration: none; font-size: 20px; color: black;">Men's Blue
+                                    Jackets</a>
+                                <h3>$145.00</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <button class="btn" style=" top: 55px; left: 180px; position: relative;
+                          background-color: rgb(158, 145, 145); color: white;">+</button>
+                    </div>
+                </div>
+            </div>
+
+        </div><br><br>
+        <div class="row">
+            <div class="col-md-4">
+                <div>
+                    <img src="image2/product_10.jpg" alt="" class="w-100 px-2">
+                </div><br>
+                <div style="display: flex;">
+                    <div>
+                        <div class="rating rating_4" style="display: flex; padding-left: 20px; color: yellow;">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <div style="padding-left: 20px;">
+                            <h1><a href="" style="text-decoration: none; font-size: 20px; color: black;">Woman's Long
+                                    Dress</a>
+                            </h1>
+                            <h3>$45 .00</h3>
+                        </div>
+                    </div>
+
+                    <div>
+                        <button class="btn" style=" top: 55px; left: 150px; position: relative;
+                          background-color: rgb(158, 145, 145); color: white;">+</button>
+                    </div>
+
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div>
+                    <img src="image2/product_11.jpg" alt="" class="w-100 px-2">
+                </div><br>
+                <div style="display: flex;">
+                    <div>
+                        <div class="rating rating_4" style="display: flex; padding-left: 10px; color: yellow;">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <div style="padding-left: 10px;">
+                            <h1><a href="" style="text-decoration: none; font-size: 20px; color: black;">Two Piece
+                                    Swimsuit</a>
+                            </h1>
+                            <h3>$35 .00</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <button class="btn" style=" top: 55px; left: 180px; position: relative;
+                          background-color: rgb(158, 145, 145); color: white;">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div>
+                    <img src="image2/product_12.jpg" alt="" class="w-100 px-2">
+                </div><br>
+                <div style="display: flex;">
+                    <div>
+                        <div class="rating rating_4" style="display: flex; padding-left: 10px; color: yellow;">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <div style="padding-left: 10px;">
+                            <h1><a href="" style="text-decoration: none; font-size: 20px; color: black;">Men's Blue
+                                    Jackets</a>
+                                <h3>$145.00</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <button class="btn" style=" top: 55px; left: 180px; position: relative;
+                          background-color: rgb(158, 145, 145); color: white;">+</button>
+                    </div>
+                </div>
+            </div>
+
+        </div><br><br>
+        <div style="display: flex;">
+            <div class="producta c0l-md-6 container px-2">
+                <div class="product_1">
+                    <center style="margin-top: 70px;">
+                        <h1>30% off</h1>
+                        <h3>ON ALL SHOES</h3><br><br>
+                        <button class="btn btn-outline btn-secondary">Check Out</button>
+                    </center>
+                </div>
+            </div>
+            <div class="productb c0l-md-6 container px-2">
+                <div class="product_2">
+                    <center style="margin-top: 70px;">
+                        <h1>30% off</h1>
+                        <h3>ON ALL SHOES</h3><br><br>
+                        <button class="btn btn-outline btn-secondary">Check Out</button>
+                    </center>
+                </div>
+            </div>
+
+        </div>
+        <div class="container">
+            <div class=" mt-5"
+                style="background-image: url(image2/newsletter.jpg); background-repeat: no-repeat; height: 450px; width: 100%; display: inline-block; align-items: center; justify-content: center;">
+                <div>
+                    <center>
+                        <h3 style="color: white; font-size: 20px; margin-top: 30px;">ONLY THE BEST</h3>
+                        <h1 style="font-size: 50px; color: white;" class="mt-5">SUBSCRIBE FOR A 20% DISCOUNT</h1>
+                    </center>
+                </div>
+                <center>
+                    <div>
+                        <form action="" style="margin-top: 60px;">
+                            <input type="text" required="required" placeholder="enter email here"
+                                style="width: 50%; height: 50px;">
+                            <button class="news-letter button"
+                                style="width: 10%; height: 50px; background-color: rgb(92, 55, 55);">subscribe
+                            </button>
+
+                        </form>
+                    </div>
+                    >
+                    <div style="margin: 10px;">
+                        <p style="width: 50%; color: white;">Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                            Est
+                            culpa possimus
+                            optio ullam odio exercitationem id incidunt accusamus, magni
+                            atque deleniti tempora expedita inventore perferendis aspernatur quas corporis hic voluptas!
+                        </p>
+                    </div>
+                </center>
+
+            </div>
+        </div><br><br><br>
+        <div>
+            <footer>
+                <div>
+                    <center>
+                        <h1 style="font-size: 50px;">
+                            Wish
+                        </h1>
+                    </center>
+                </div>
+                <div style="display: flex; height: 100px;">
+                    <ul style="display: flex; list-style: none; position: relative; padding-left: 380px;">
+                        <li class="nav-item p-4">
+                            <a class="nav-link" href="project2.html"> HOME</a>
+                        </li>
+                        <li class="nav-item p-4">
+                            <a class="nav-link" href="categories2.html">CLOTHES</a>
+                        </li>
+                        <li class="nav-item p-4">
+                            <a class="nav-link" href="categories2.html">ACCESORIES</a>
+                        </li>
+                        <li class="nav-item p-4">
+                            <a class="nav-link" href="categories2.html">LINGERIES</a>
+                        </li>
+                        <li class="nav-item p-4">
+                            <a class="nav-link" href="categories2.html">CONTACT</a>
+                        </li>
+                    </ul>
+                </div><br>
+
+                <div>
+                    <ul style="list-style-type: none; display: flex; position: relative; padding-left: 550px;">
+                        <li><a href="#" style="margin: 10px;"><i class="fa fa-pinterest"></i></a></li>
+                        <li><a href="#" style="margin: 10px;"><i class="fa fa-linkedin"></i></a></li>
+                        <li><a href="#" style="margin: 10px;"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                        </li>
+                        <li><a href="#" style="margin: 10px;"><i class="fa fa-reddit-alien" aria-hidden="true"></i></a>
+                        </li>
+                        <li><a href="#" style="margin: 10px;"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                    </ul>
+                </div><br>
+                <div>
+                    <h6>
+                        <center>
+                            Copyright ©2024 All rights reserved | This template is made with love by Jeeniscode
+                        </center>
+                    </h6>
+                </div>
+            </footer>
+        </div>
+</body>
+
+</html>
